@@ -1,3 +1,6 @@
-Welcome to the Service Visit Management System wiki! Here we will lay out the features and use cases for the various components of the system.
+This wiki will document the requirements and manual testing for each component of the Service Visit Management System.
 
-[Service Tech Mobile Application](https://github.com/UWG-Software-Engineering/ServiceVisitManagementSystem/wiki/Service-Tech-Mobile-Application)
+# Service Tech Mobile Application
+[Documentation](https://github.com/UWG-Software-Engineering/ServiceVisitManagementSystem/wiki/Service-Tech-Mobile-Application)
+
+[Manual Tests](https://github.com/UWG-Software-Engineering/ServiceVisitManagementSystem/wiki/Service-Tech-Mobile-Application)
